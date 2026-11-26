@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="cartao">
+        <h1>Dragon Ball</h1>
+        <p>Digite o nome de um personagem</p>
+
+        <form id="formulario">
+            <div class="linha-busca">
+                <input type="text" id="campo-nome"
+                placeholder="Ex: Goku, Vegeta..." required>
+
+                <button type="submit">Buscar</button>
+            </div>
+        </form>
+
+        <span id="mensagem"></span>
+
+        <div class="personagem">
+            <img id="imagem-personagem" src="goku.jpg" alt="goku">
+            <img id="imagem-personagem" src="bulmama.jpg" alt="bulma">
+            <img id="imagem-personagem" src="piccolo.jpg" alt="piccolo">
+             <img id="imagem-personagem" src="vegeta.jpg" alt="vegeta">
+          
+          
+          
+            <h2 id="nome-personagem"></h2>
+
+            <p><strong>Gênero:</strong>
+            <span id="genero"></span></p>
+
+            <p><strong>KI:</strong>
+            <span id="ki"></span></p>
+
+            <p><strong>KI Máximo:</strong>
+            <span id="maxki"></span></p>
+
+            <p><strong>Raça:</strong>
+            <span id="raca"></span></p>
+
+            <p><strong>Afiliação:</strong>
+            <span id="afiliacao"></span></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
